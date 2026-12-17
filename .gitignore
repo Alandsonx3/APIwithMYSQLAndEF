@@ -1,0 +1,12 @@
+# Build output and IDE files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+appsettings.Local.json
